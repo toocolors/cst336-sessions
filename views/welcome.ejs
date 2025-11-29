@@ -1,0 +1,28 @@
+<!-- Head -->
+<%- include('partials/head.ejs') %>
+
+<body>
+    <main>
+        <h1>Login/Signup Test</h1><hr>
+
+        Welcome!
+        <br>
+        You managed to signup and login!
+        <br>
+        As mentioned, your login credentials are being stored on a SQL database,
+        and your password was validated using bcrypt.
+        <br>
+        Now that you are logged in, try cliking <a href="/myProfile">that link</a> from before.
+        <br>
+        Or, you can logout to go back to the login page.
+
+        <!-- Logout -->
+        <form action="/logout">
+            <button>Logout</button>
+        </form>
+
+        <!-- Footer -->
+        <%- include('partials/footer.ejs') %>
+    </main>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!-- Head -->
+<%- include('partials/head.ejs') %>
+
+<body>
+    <main>
+        <h1>Login/Signup Test</h1><hr>
+
+        Hello!
+        <br>
+        This website was built as part of a university assignment.
+        <br>
+        This website uses an SQL database to store user credentials,
+        and uses bcrypt to hash passwords.
+        <br>
+        First off, try clicking <a href="/myProfile">this link</a>.
+        <br>
+        Notice how it only seems to refresh this page?
+        <br><br>
+        To continue, please login or signup.
+        <br>
+
+        <form action="/login" method="POST">
+            Username:
+            <input type="text" name="username">
+            <br>
+            Password:
+            <input type="password" name="password">
+            <br>
+            <button>Login</button>
+        </form>
+
+        <br>
+
+        <!-- Sign Up -->
+        Don't have an account?
+        <form action="/signup">
+            <button>Sign Up</button>
+        </form>
+
+        <!-- Footer -->
+        <%- include('partials/footer.ejs') %>
+    </main>
+</body>
+</html>

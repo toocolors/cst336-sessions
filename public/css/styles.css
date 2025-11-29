@@ -1,0 +1,20 @@
+body {
+    text-align: center;
+    width: 1000px;
+    margin: auto;
+    background-color: gray;
+    font-size: 1.2em;
+}
+
+main {
+    background-color: white;
+    padding: 10px;
+}
+
+.red {
+    color: red;
+}
+
+.gray {
+    color: gray;
+}

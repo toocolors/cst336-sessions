@@ -1,0 +1,42 @@
+<!-- Head -->
+<%- include('partials/head.ejs') %>
+
+<body>
+    <main>
+        <h1>Login/Signup Test</h1><hr>
+
+        Welcome, new user!
+        <br>
+        Please enter a username and password below to signup.
+        <br>
+        Then, you will be redirected to the login page, where you can login.
+        <br>
+        <span class="gray">Note: Username must be 1-8 characters long.</span>
+
+        <% if(typeof error !== 'undefined') { %>
+            <br><span class="red"><%= error %></span><br>
+        <% } %>
+
+        <form action="/signup" method="POST">
+            Username:
+            <input id="username" type="text" name="username">
+            <span id="usernameErr" class="red"></span>
+            <br>
+            Password:
+            <input id="password" type="password" name="password">
+            <span id="passwordErr" class="red"></span>
+            <br>
+            <button id="signupBtn">Sign Up</button>
+        </form>
+
+        <br>
+        
+        <form action="/">
+            <button>Back to Login</button>
+        </form>
+
+        <!-- Footer -->
+        <%- include('partials/footer.ejs') %>
+    </main>
+</body>
+</html>
